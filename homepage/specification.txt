@@ -1,0 +1,8 @@
+h1, h2, h3, h4, h5, h6, p - used to talk to the user, with a cool effect as the text is shrinking
+li, ol - used to have a list of texts, almost like a low budget cutscene
+a, div, button - used to transfer the user to different pages
+marquee - used to make the cheeseburger move for a fun game
+button - used for a game
+width, height - set dimensions of cheeseburger image
+color, font-family - used to give the text more "personality"
+-webkit-user-drag, user-drag - to fix an issue in the clicking of the cheeseburger
